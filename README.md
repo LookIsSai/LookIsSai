@@ -1,6 +1,6 @@
 <!-- ====== Top Banner ====== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=280&section=header&text=LookIsSai!&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Dev%20%7C%20Networking%20%7C%20Cybersecurity&descAlignY=60&descSize=22" width="1000">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=280&section=header&text=ZEOOO&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Dev%20%7C%20Networking%20%7C%20Cybersecurity&descAlignY=60&descSize=22" width="1000">
 </div>
 
 <div align="center">
